@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Workers</title>
+
+<link rel="stylesheet" href="../css/workers.css">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<h2>Scheduler</h2>
+
+<ul>
+
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="projects.html">Projects</a></li>
+<li><a href="queues.html">Queues</a></li>
+<li><a href="jobs.html">Jobs</a></li>
+<li><a href="workers.html">Workers</a></li>
+<li>Execution Logs</li>
+<li>Settings</li>
+<li>Logout</li>
+
+</ul>
+
+</div>
+
+<div class="main">
+
+<h1>Worker Management</h1>
+
+<div class="worker-form">
+
+<input
+type="text"
+id="workerName"
+placeholder="Worker Name">
+
+<select id="workerStatus">
+
+<option>Online</option>
+<option>Offline</option>
+
+</select>
+
+<input
+type="number"
+id="runningJobs"
+placeholder="Running Jobs">
+
+<button onclick="addWorker()">
+
+Add Worker
+
+</button>
+
+</div>
+
+<table id="workerTable">
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+<th>Worker</th>
+<th>Status</th>
+<th>Running Jobs</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+</tbody>
+
+</table>
+
+</div>
+
+<script src="../js/workers.js"></script>
+
+</body>
+
+</html>

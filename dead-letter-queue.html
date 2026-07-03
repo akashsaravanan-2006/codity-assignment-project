@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dead Letter Queue</title>
+
+<link rel="stylesheet" href="../css/dead-letter-queue.css">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<h2>Scheduler</h2>
+
+<ul>
+
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="projects.html">Projects</a></li>
+<li><a href="queues.html">Queues</a></li>
+<li><a href="jobs.html">Jobs</a></li>
+<li><a href="workers.html">Workers</a></li>
+<li><a href="logs.html">Execution Logs</a></li>
+<li><a href="retry-policy.html">Retry Policy</a></li>
+<li><a href="dead-letter-queue.html">Dead Letter Queue</a></li>
+<li>Settings</li>
+<li>Logout</li>
+
+</ul>
+
+</div>
+
+<div class="main">
+
+<h1>Dead Letter Queue</h1>
+
+<table id="dlqTable">
+
+<thead>
+
+<tr>
+
+<th>Job ID</th>
+<th>Job Name</th>
+<th>Queue</th>
+<th>Failure Reason</th>
+<th>Retry Count</th>
+<th>Status</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>201</td>
+<td>Email Notification</td>
+<td>Email Queue</td>
+<td>SMTP Server Down</td>
+<td>3</td>
+<td>Failed</td>
+
+</tr>
+
+<tr>
+
+<td>202</td>
+<td>Generate Report</td>
+<td>Report Queue</td>
+<td>Database Timeout</td>
+<td>5</td>
+<td>Failed</td>
+
+</tr>
+
+<tr>
+
+<td>203</td>
+<td>SMS Alert</td>
+<td>SMS Queue</td>
+<td>API Not Reachable</td>
+<td>3</td>
+<td>Failed</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+<script src="../js/dead-letter-queue.js"></script>
+
+</body>
+
+</html>

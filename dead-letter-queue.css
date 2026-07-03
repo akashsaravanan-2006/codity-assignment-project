@@ -1,0 +1,55 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+display:flex;
+background:#f5f7fa;
+}
+
+.sidebar{
+width:240px;
+height:100vh;
+background:#1f2937;
+color:white;
+padding:20px;
+}
+
+.sidebar ul{
+list-style:none;
+}
+
+.sidebar li{
+padding:15px;
+}
+
+.sidebar a{
+color:white;
+text-decoration:none;
+}
+
+.main{
+flex:1;
+padding:30px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+background:white;
+}
+
+table th,
+table td{
+padding:15px;
+border:1px solid #ddd;
+text-align:center;
+}
+
+table th{
+background:#dc2626;
+color:white;
+}

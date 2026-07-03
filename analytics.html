@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard Analytics</title>
+
+<link rel="stylesheet" href="../css/analytics.css">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<h2>Scheduler</h2>
+
+<ul>
+
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="projects.html">Projects</a></li>
+<li><a href="queues.html">Queues</a></li>
+<li><a href="jobs.html">Jobs</a></li>
+<li><a href="workers.html">Workers</a></li>
+<li><a href="logs.html">Execution Logs</a></li>
+<li><a href="retry-policy.html">Retry Policy</a></li>
+<li><a href="dead-letter-queue.html">Dead Letter Queue</a></li>
+<li><a href="analytics.html">Analytics</a></li>
+<li>Logout</li>
+
+</ul>
+
+</div>
+
+<div class="main">
+
+<h1>Dashboard Analytics</h1>
+
+<div class="cards">
+
+<div class="card">
+<h2>Projects</h2>
+<h1>12</h1>
+</div>
+
+<div class="card">
+<h2>Queues</h2>
+<h1>25</h1>
+</div>
+
+<div class="card">
+<h2>Running Jobs</h2>
+<h1>42</h1>
+</div>
+
+<div class="card">
+<h2>Completed Jobs</h2>
+<h1>510</h1>
+</div>
+
+<div class="card">
+<h2>Failed Jobs</h2>
+<h1>6</h1>
+</div>
+
+<div class="card">
+<h2>Workers Online</h2>
+<h1>8</h1>
+</div>
+
+</div>
+
+<h2>System Health</h2>
+
+<table>
+
+<tr>
+<th>Component</th>
+<th>Status</th>
+</tr>
+
+<tr>
+<td>Database</td>
+<td>Running</td>
+</tr>
+
+<tr>
+<td>Worker Service</td>
+<td>Running</td>
+</tr>
+
+<tr>
+<td>Queue Manager</td>
+<td>Healthy</td>
+</tr>
+
+<tr>
+<td>Scheduler</td>
+<td>Healthy</td>
+</tr>
+
+</table>
+
+</div>
+
+<script src="../js/analytics.js"></script>
+
+</body>
+</html>

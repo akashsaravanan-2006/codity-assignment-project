@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Job Management</title>
+
+    <link rel="stylesheet" href="../css/jobs.css">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <h2>Scheduler</h2>
+
+    <ul>
+
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="queues.html">Queues</a></li>
+        <li><a href="jobs.html">Jobs</a></li>
+        <li>Workers</li>
+        <li>Execution Logs</li>
+        <li>Settings</li>
+        <li>Logout</li>
+
+    </ul>
+
+</div>
+
+<div class="main">
+
+<h1>Job Management</h1>
+
+<div class="job-form">
+
+<input type="text"
+id="jobName"
+placeholder="Job Name">
+
+<select id="jobType">
+
+<option>Immediate</option>
+<option>Delayed</option>
+<option>Scheduled</option>
+<option>Recurring</option>
+
+</select>
+
+<select id="priority">
+
+<option>High</option>
+<option>Medium</option>
+<option>Low</option>
+
+</select>
+
+<button onclick="addJob()">
+
+Create Job
+
+</button>
+
+</div>
+
+<table id="jobTable">
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+
+<th>Job Name</th>
+
+<th>Type</th>
+
+<th>Priority</th>
+
+<th>Status</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+</tbody>
+
+</table>
+
+</div>
+
+<script src="../js/jobs.js"></script>
+
+</body>
+
+</html>

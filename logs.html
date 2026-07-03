@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Execution Logs</title>
+
+<link rel="stylesheet" href="../css/logs.css">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<h2>Scheduler</h2>
+
+<ul>
+
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="projects.html">Projects</a></li>
+<li><a href="queues.html">Queues</a></li>
+<li><a href="jobs.html">Jobs</a></li>
+<li><a href="workers.html">Workers</a></li>
+<li><a href="logs.html">Execution Logs</a></li>
+<li>Retry Policy</li>
+<li>Dead Letter Queue</li>
+<li>Settings</li>
+<li>Logout</li>
+
+</ul>
+
+</div>
+
+<div class="main">
+
+<h1>Execution Logs</h1>
+
+<table id="logTable">
+
+<thead>
+
+<tr>
+
+<th>Job ID</th>
+<th>Job Name</th>
+<th>Worker</th>
+<th>Start Time</th>
+<th>End Time</th>
+<th>Status</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>101</td>
+<td>Email Notification</td>
+<td>Worker-1</td>
+<td>10:30 AM</td>
+<td>10:31 AM</td>
+<td>Completed</td>
+
+</tr>
+
+<tr>
+
+<td>102</td>
+<td>Generate Report</td>
+<td>Worker-2</td>
+<td>10:45 AM</td>
+<td>-</td>
+<td>Running</td>
+
+</tr>
+
+<tr>
+
+<td>103</td>
+<td>SMS Alert</td>
+<td>Worker-3</td>
+<td>11:00 AM</td>
+<td>11:02 AM</td>
+<td>Failed</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+<script src="../js/logs.js"></script>
+
+</body>
+
+</html>

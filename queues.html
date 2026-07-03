@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Queue Management</title>
+
+    <link rel="stylesheet" href="../css/queues.css">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <h2>Scheduler</h2>
+
+    <ul>
+
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="queues.html">Queues</a></li>
+        <li>Jobs</li>
+        <li>Workers</li>
+        <li>Execution Logs</li>
+        <li>Settings</li>
+        <li>Logout</li>
+
+    </ul>
+
+</div>
+
+<div class="main">
+
+    <h1>Queue Management</h1>
+
+    <div class="queue-form">
+
+        <input
+                type="text"
+                id="queueName"
+                placeholder="Queue Name">
+
+        <select id="priority">
+
+            <option>High</option>
+            <option>Medium</option>
+            <option>Low</option>
+
+        </select>
+
+        <input
+                type="number"
+                id="concurrency"
+                placeholder="Concurrency">
+
+        <button onclick="addQueue()">
+
+            Create Queue
+
+        </button>
+
+    </div>
+
+    <table id="queueTable">
+
+        <thead>
+
+        <tr>
+
+            <th>ID</th>
+            <th>Queue</th>
+            <th>Priority</th>
+            <th>Concurrency</th>
+            <th>Status</th>
+
+        </tr>
+
+        </thead>
+
+        <tbody>
+
+        </tbody>
+
+    </table>
+
+</div>
+
+<script src="../js/queues.js"></script>
+
+</body>
+
+</html>

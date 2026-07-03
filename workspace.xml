@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="ff5e4648-afe5-4942-abf4-b47a890e7089" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 0
+}]]></component>
+  <component name="ProjectId" id="3Fw2sl3tqnFudilSQ34MjLvt89v" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.DashboardTest.executor": "Run",
+    "Application.DeleteProjectTest.executor": "Run",
+    "Application.JobTest.executor": "Run",
+    "Application.LoginTest.executor": "Run",
+    "Application.QueueTest.executor": "Run",
+    "Application.RegisterTest.executor": "Run",
+    "Application.RetryPolicyTest.executor": "Run",
+    "Application.SearchProjectTest.executor": "Run",
+    "Application.TestConnection.executor": "Run",
+    "Application.ViewProjectTest.executor": "Run",
+    "Application.ViewQueueTest.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "onboarding.tips.debug.path": "C:/Users/lenovo/Downloads/codity/src/main/java/org/example/Main.java",
+    "run.code.analysis.last.selected.profile": "pProject Default"
+  }
+}]]></component>
+  <component name="RunManager" selected="Application.DashboardTest">
+    <configuration name="DashboardTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.scheduler.test.DashboardTest" />
+      <module name="codity" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.scheduler.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="JobTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.scheduler.test.JobTest" />
+      <module name="codity" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.scheduler.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="QueueTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.scheduler.test.QueueTest" />
+      <module name="codity" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.scheduler.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="RetryPolicyTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.scheduler.test.RetryPolicyTest" />
+      <module name="codity" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.scheduler.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ViewQueueTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.scheduler.test.ViewQueueTest" />
+      <module name="codity" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.scheduler.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.DashboardTest" />
+        <item itemvalue="Application.RetryPolicyTest" />
+        <item itemvalue="Application.JobTest" />
+        <item itemvalue="Application.ViewQueueTest" />
+        <item itemvalue="Application.QueueTest" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="ff5e4648-afe5-4942-abf4-b47a890e7089" name="Changes" comment="" />
+      <created>1782972022598</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1782972022598</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/com/scheduler/Main.java</url>
+          <line>13</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
